@@ -1,0 +1,169 @@
+=========TASK MANAGER=========      
+1 - Criar Tarefa
+2 - Listar Tarefas
+3 - Deletar Tarefas
+4 - Editar Tarefas
+5 - Sair
+0 tarefas atuais
+------------------------------      
+Escolha entre uma das opções acima: 1
+Digite o nome da tarefa que você quer criar:   
+A tarefa deve possuir algo para ser adicionada!
+
+
+=========TASK MANAGER=========
+1 - Criar Tarefa
+2 - Listar Tarefas
+3 - Deletar Tarefas
+4 - Editar Tarefas
+5 - Sair
+0 tarefas atuais
+------------------------------
+Escolha entre uma das opções acima: 1
+Digite o nome da tarefa que você quer criar: Pedro
+Tarefa adicionada
+
+
+=========TASK MANAGER=========
+1 - Criar Tarefa
+2 - Listar Tarefas
+3 - Deletar Tarefas
+4 - Editar Tarefas
+5 - Sair
+0 tarefas atuais
+------------------------------
+Escolha entre uma das opções acima: 1
+Digite o nome da tarefa que você quer criar: Pedro
+Tarefa adicionada
+=========TASK MANAGER=========
+1 - Criar Tarefa
+2 - Listar Tarefas
+3 - Deletar Tarefas
+4 - Editar Tarefas
+5 - Sair
+1 tarefas atuais
+------------------------------
+Escolha entre uma das opções acima: 2
+1. Pedro
+
+
+=========TASK MANAGER=========
+1 - Criar Tarefa
+2 - Listar Tarefas
+3 - Deletar Tarefas
+4 - Editar Tarefas
+5 - Sair
+1 tarefas atuais
+------------------------------
+Escolha entre uma das opções acima: 4
+Digite o número da tarefa que você quer editar: 1
+Digite a nova tarefa: Petros
+A tarefa Pedro foi editada para Petros com sucesso.
+
+=========TASK MANAGER=========
+1 - Criar Tarefa
+2 - Listar Tarefas
+3 - Deletar Tarefas
+4 - Editar Tarefas
+5 - Sair
+1 tarefas atuais
+------------------------------
+Escolha entre uma das opções acima: 2
+1. Petros
+
+
+=========TASK MANAGER=========
+1 - Criar Tarefa
+2 - Listar Tarefas
+3 - Deletar Tarefas
+4 - Editar Tarefas
+5 - Sair
+1 tarefas atuais
+------------------------------
+Escolha entre uma das opções acima: 3
+Digite o número da tarefa que você quer deletar: 
+APENAS DIGITE NÚMEROS!
+
+
+=========TASK MANAGER=========
+1 - Criar Tarefa
+2 - Listar Tarefas
+3 - Deletar Tarefas
+4 - Editar Tarefas
+5 - Sair
+1 tarefas atuais
+------------------------------
+Escolha entre uma das opções acima: 3
+Digite o número da tarefa que você quer deletar: 1
+A tarefa Petros foi deletada.
+
+
+=========TASK MANAGER=========
+1 - Criar Tarefa
+2 - Listar Tarefas
+3 - Deletar Tarefas
+4 - Editar Tarefas
+5 - Sair
+0 tarefas atuais
+------------------------------
+Escolha entre uma das opções acima: 3
+Sem tarefas para serem excluidas!
+
+
+=========TASK MANAGER=========
+1 - Criar Tarefa
+2 - Listar Tarefas
+3 - Deletar Tarefas
+4 - Editar Tarefas
+5 - Sair
+0 tarefas atuais
+------------------------------
+Escolha entre uma das opções acima: 4
+Sem tarefas para serem editadas!
+
+
+=========TASK MANAGER=========      
+1 - Criar Tarefa
+2 - Listar Tarefas
+3 - Deletar Tarefas
+4 - Editar Tarefas
+5 - Sair
+0 tarefas atuais
+------------------------------      
+Escolha entre uma das opções acima: 5
+Você tem certeza que quer sair? [S/N] 
+Opção inválida!
+
+
+=========TASK MANAGER=========
+1 - Criar Tarefa
+2 - Listar Tarefas
+3 - Deletar Tarefas
+4 - Editar Tarefas
+5 - Sair
+0 tarefas atuais
+------------------------------
+Escolha entre uma das opções acima: 5
+Você tem certeza que quer sair? [S/N] n
+=========TASK MANAGER=========
+1 - Criar Tarefa
+2 - Listar Tarefas
+3 - Deletar Tarefas
+4 - Editar Tarefas
+5 - Sair
+0 tarefas atuais
+------------------------------
+Escolha entre uma das opções acima:
+
+
+=========TASK MANAGER=========
+1 - Criar Tarefa
+2 - Listar Tarefas
+3 - Deletar Tarefas
+4 - Editar Tarefas
+5 - Sair
+0 tarefas atuais
+------------------------------
+Escolha entre uma das opções acima: 5
+Você tem certeza que quer sair? [S/N] s
+👋 Até mais!
